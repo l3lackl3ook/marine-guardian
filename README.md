@@ -1,0 +1,17 @@
+# Marine Guardian · Marine Mystery
+
+สำรวจอ่าวบ้านหาด ดำน้ำถ่ายภาพและเก็บหลักฐานเพื่อสืบว่าปลาหายไปไหน
+
+[เล่นเกมบนเว็บ](https://marine-guardian-maythas.vercel.app/)
+
+## เปิดโปรเจกต์
+
+ใช้ Godot 4.7 บน Windows หรือ macOS เปิด [project.godot](project.godot) แล้วกด F5 เพื่อเริ่มเล่นจาก [ฉากหลัก](scenes/main.tscn)
+
+- [scripts](scripts) โค้ดเกมและการควบคุม
+- [scenes](scenes) ฉากของเกม
+- [assets](assets) โมเดล ภาพ และเสียง
+- [shaders](shaders) การแสดงผล
+- [สัญญาอนุญาตฟอนต์](assets/fonts/fredoka-LICENSE)
+
+ชุดนี้จัดไว้สำหรับเปิดเกมใน Godot โดยแยกเครื่องมือภายใน ไฟล์ทดลอง และการตั้งค่าโฮสต์ออก การแก้โค้ดใน repo นี้ไม่เปลี่ยนเกมบนเว็บโดยอัตโนมัติ

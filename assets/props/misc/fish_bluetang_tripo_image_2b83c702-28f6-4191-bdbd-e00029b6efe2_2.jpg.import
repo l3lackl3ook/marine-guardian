@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bwue80ko0s2r2"
+path.s3tc="res://.godot/imported/fish_bluetang_tripo_image_2b83c702-28f6-4191-bdbd-e00029b6efe2_2.jpg-6882db9c6d1784900eabb4152cd74fc5.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "53bd7f9473d62cef7c4932ac577d3b5b"
+}
+
+[deps]
+
+source_file="res://assets/props/misc/fish_bluetang_tripo_image_2b83c702-28f6-4191-bdbd-e00029b6efe2_2.jpg"
+dest_files=["res://.godot/imported/fish_bluetang_tripo_image_2b83c702-28f6-4191-bdbd-e00029b6efe2_2.jpg-6882db9c6d1784900eabb4152cd74fc5.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.75
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=1
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=1
+roughness/src_normal="res://assets/props/misc/fish_bluetang_tripo_image_2b83c702-28f6-4191-bdbd-e00029b6efe2_2.jpg"
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=1024
+detect_3d/compress_to=0

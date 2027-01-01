@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bt7uir4y3rmlc"
+path.s3tc="res://.godot/imported/fish_seaturtle_tripo_image_9f414490-5d04-490f-a9d6-41861e802f21_1.jpg-1599af30561925ec1f8fa797c728e496.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "4f8134b1c43a5c1cde8247799f4de26a"
+}
+
+[deps]
+
+source_file="res://assets/props/misc/fish_seaturtle_tripo_image_9f414490-5d04-490f-a9d6-41861e802f21_1.jpg"
+dest_files=["res://.godot/imported/fish_seaturtle_tripo_image_9f414490-5d04-490f-a9d6-41861e802f21_1.jpg-1599af30561925ec1f8fa797c728e496.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.75
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=1024
+detect_3d/compress_to=0

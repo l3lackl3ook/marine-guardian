@@ -1,0 +1,208 @@
+[gd_scene format=3 uid="uid://bmarinehub01"]
+
+[ext_resource type="Script" uid="uid://bj0jrokknw4hx" path="res://scripts/hub_world.gd" id="1_hub"]
+
+[node name="HubWorld" type="Node3D" unique_id=1938554852]
+script = ExtResource("1_hub")
+editor_preview = true
+
+[node name="MapLayout" type="Node3D" parent="." unique_id=1808699006]
+
+[node name="Structures" type="Node3D" parent="MapLayout" unique_id=1190878541]
+
+[node name="Structure_ResearchCenter" type="Node3D" parent="MapLayout/Structures" unique_id=1985015041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -47)
+
+[node name="Structure_DiveShop" type="Node3D" parent="MapLayout/Structures" unique_id=1379585057]
+transform = Transform3D(0.5735765, 0, 0.819152, 0, 1, 0, -0.819152, 0, 0.5735765, -26, 0, -8)
+
+[node name="Structure_BoatShop" type="Node3D" parent="MapLayout/Structures" unique_id=425404699]
+transform = Transform3D(-0.9063078, 0, -0.42261827, 0, 1, 0, 0.42261827, 0, -0.9063078, 31, 0, 2)
+
+[node name="Structure_Market" type="Node3D" parent="MapLayout/Structures" unique_id=1794594437]
+transform = Transform3D(0.93969256, 0, -0.34202027, 0, 1, 0, 0.34202027, 0, 0.93969256, 13, 0, -3)
+
+[node name="Structure_BeachBar" type="Node3D" parent="MapLayout/Structures" unique_id=1208281343]
+transform = Transform3D(0.9781475, 0, 0.20791216, 0, 1, 0, -0.20791216, 0, 0.9781475, -19, 0, 2)
+
+[node name="Houses" type="Node3D" parent="MapLayout" unique_id=221121366]
+
+[node name="House_01" type="Node3D" parent="MapLayout/Houses" unique_id=1846397547]
+transform = Transform3D(0.9902681, 0, 0.13917276, 0, 1, 0, -0.13917276, 0, 0.9902681, -20, 0, -36)
+
+[node name="House_02" type="Node3D" parent="MapLayout/Houses" unique_id=1167030225]
+transform = Transform3D(0.9902681, 0, -0.13917276, 0, 1, 0, 0.13917276, 0, 0.9902681, 20, 0, -36)
+
+[node name="House_03" type="Node3D" parent="MapLayout/Houses" unique_id=1111598027]
+transform = Transform3D(0.64278734, 0, 0.7660447, 0, 1, 0, -0.7660447, 0, 0.64278734, -35, 0, -35)
+
+[node name="House_04" type="Node3D" parent="MapLayout/Houses" unique_id=516259909]
+transform = Transform3D(0.64278734, 0, -0.7660447, 0, 1, 0, 0.7660447, 0, 0.64278734, 35, 0, -35)
+
+[node name="House_05" type="Node3D" parent="MapLayout/Houses" unique_id=2082872128]
+transform = Transform3D(0.8191522, 0, 0.5735762, 0, 1, 0, -0.5735762, 0, 0.8191522, -50, 0, -42)
+
+[node name="House_06" type="Node3D" parent="MapLayout/Houses" unique_id=395564777]
+transform = Transform3D(0.8191522, 0, -0.5735762, 0, 1, 0, 0.5735762, 0, 0.8191522, 50, 0, -44)
+
+[node name="Venues" type="Node3D" parent="MapLayout" unique_id=1587213421]
+
+[node name="Venue_NeonClub" type="Node3D" parent="MapLayout/Venues" unique_id=246005156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42, 0, -2)
+
+[node name="Venue_BanhadClub" type="Node3D" parent="MapLayout/Venues" unique_id=1945745407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, -20)
+
+[node name="Venue_Restaurant" type="Node3D" parent="MapLayout/Venues" unique_id=939826821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 0, -54)
+
+[node name="Venue_MusicShop" type="Node3D" parent="MapLayout/Venues" unique_id=1667416255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46, 0, -52)
+
+[node name="NPCs" type="Node3D" parent="MapLayout" unique_id=1878487914]
+
+[node name="NPC_AuntySom" type="Node3D" parent="MapLayout/NPCs" unique_id=288840749]
+transform = Transform3D(-1, 0, -3.2584137e-07, 0, 1, 0, 3.2584137e-07, 0, -1, 11, 0, -1)
+
+[node name="NPC_UncleRavi" type="Node3D" parent="MapLayout/NPCs" unique_id=1525262605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2, 0.05, 24)
+
+[node name="NPC_Mali" type="Node3D" parent="MapLayout/NPCs" unique_id=841774764]
+transform = Transform3D(-0.49999985, 0, 0.8660255, 0, 1, 0, -0.8660255, 0, -0.49999985, -10, 0, -4)
+
+[node name="NPC_Chai" type="Node3D" parent="MapLayout/NPCs" unique_id=692358634]
+transform = Transform3D(-0.8660255, 0, 0.49999982, 0, 1, 0, -0.49999982, 0, -0.8660255, -26, 0, -2.5)
+
+[node name="NPC_Nong" type="Node3D" parent="MapLayout/NPCs" unique_id=1964760863]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -37, 0, 1)
+
+[node name="NPC_CaptainDecha" type="Node3D" parent="MapLayout/NPCs" unique_id=1004560106]
+transform = Transform3D(-0.8660256, 0, -0.49999958, 0, 1, 0, 0.49999958, 0, -0.8660256, 25, 0, -4.5)
+
+[node name="NPC_LungKit" type="Node3D" parent="MapLayout/NPCs" unique_id=27875476]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -46.4, 0, -54.9)
+
+[node name="NPC_Beam" type="Node3D" parent="MapLayout/NPCs" unique_id=694373140]
+transform = Transform3D(0.7071069, 0, 0.70710665, 0, 1, 0, -0.70710665, 0, 0.7071069, -4.5, 0, -13)
+
+[node name="NPC_CaptainPreecha" type="Node3D" parent="MapLayout/NPCs" unique_id=597148393]
+transform = Transform3D(-0.9396927, 0, 0.34202, 0, 1, 0, -0.34202, 0, -0.9396927, -10, 0, 1.5)
+
+[node name="Props" type="Node3D" parent="MapLayout" unique_id=2071320588]
+
+[node name="Decoration_Town" type="Node3D" parent="MapLayout/Props" unique_id=1920920547]
+
+[node name="Prop_OxygenTank01" type="Node3D" parent="MapLayout/Props" unique_id=1364148088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.5, 0, -4.5)
+
+[node name="Prop_OxygenTank02" type="Node3D" parent="MapLayout/Props" unique_id=938516165]
+transform = Transform3D(0.76604426, 0, 0.6427878, 0, 1, 0, -0.6427878, 0, 0.76604426, -22.3, 0, -5.4)
+
+[node name="Prop_MarketCrate01" type="Node3D" parent="MapLayout/Props" unique_id=1688309844]
+transform = Transform3D(-0.99706364, 0, -0.07657865, 0, 1, 0, 0.07657865, 0, -0.99706364, 10.586922, 0, -4.6)
+
+[node name="Prop_MarketCrate03" type="Node3D" parent="MapLayout/Props" unique_id=2059333321]
+transform = Transform3D(0.98480785, 0, 0.17364828, 0, 1, 0, -0.17364828, 0, 0.98480785, 11, 0, -4.6)
+
+[node name="Prop_MarketCrate02" type="Node3D" parent="MapLayout/Props" unique_id=1606886890]
+transform = Transform3D(0.8191522, 0, 0.5735762, 0, 1, 0, -0.5735762, 0, 0.8191522, 14.8, 0, -4.9)
+
+[node name="Prop_PierCrate01" type="Node3D" parent="MapLayout/Props" unique_id=1128038888]
+transform = Transform3D(0.5735765, 0, 0.819152, 0, 1, 0, -0.819152, 0, 0.5735765, 1.9, 0.04, 27)
+
+[node name="Prop_PierCrate02" type="Node3D" parent="MapLayout/Props" unique_id=1404165727]
+transform = Transform3D(0.96592593, 0, -0.2588187, 0, 1, 0, 0.2588187, 0, 0.96592593, 2.1, 0.04, 21.5)
+
+[node name="Prop_Palm01" type="Node3D" parent="MapLayout/Props" unique_id=582764069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33, 0, -16)
+
+[node name="Prop_Palm02" type="Node3D" parent="MapLayout/Props" unique_id=1305011294]
+transform = Transform3D(0.6819982, 0, 0.7313539, 0, 1, 0, -0.7313539, 0, 0.6819982, 34, 0, -5)
+
+[node name="Prop_Palm03" type="Node3D" parent="MapLayout/Props" unique_id=1852619815]
+transform = Transform3D(-0.069756955, 0, 0.997564, 0, 1, 0, -0.997564, 0, -0.069756955, -27, 0, 4)
+
+[node name="Prop_Palm04" type="Node3D" parent="MapLayout/Props" unique_id=1069540728]
+transform = Transform3D(-0.7771465, 0, 0.6293197, 0, 1, 0, -0.6293197, 0, -0.7771465, 22, 0, 3)
+
+[node name="Prop_Palm05" type="Node3D" parent="MapLayout/Props" unique_id=1554731178]
+transform = Transform3D(-0.99026805, 0, -0.1391731, 0, 1, 0, 0.1391731, 0, -0.99026805, -38, 0, -42)
+
+[node name="Prop_Palm06" type="Node3D" parent="MapLayout/Props" unique_id=117793492]
+transform = Transform3D(-0.57357633, 0, -0.8191521, 0, 1, 0, 0.8191521, 0, -0.57357633, 38, 0, -42)
+
+[node name="Islands" type="Node3D" parent="MapLayout" unique_id=1107733164]
+
+[node name="Island_01" type="Node3D" parent="MapLayout/Islands" unique_id=335902746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 95)
+
+[node name="Island_02" type="Node3D" parent="MapLayout/Islands" unique_id=1297633991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 95, 0, 75)
+
+[node name="Island_03" type="Node3D" parent="MapLayout/Islands" unique_id=2124704056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, 135)
+
+[node name="Island_04" type="Node3D" parent="MapLayout/Islands" unique_id=253466148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -115, 0, 45)
+
+[node name="Island_05" type="Node3D" parent="MapLayout/Islands" unique_id=1187783555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125, 0, 130)
+
+[node name="Island_06" type="Node3D" parent="MapLayout/Islands" unique_id=109492859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55, 0, 150)
+
+[node name="Terrain" type="Node3D" parent="MapLayout" unique_id=1435127927]
+
+[node name="Terrain_Island" type="Node3D" parent="MapLayout/Terrain" unique_id=997539582]
+
+[node name="Terrain_Shoreline" type="Node3D" parent="MapLayout/Terrain" unique_id=1809794649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.21, 6.6)
+
+[node name="Terrain_Seabed" type="Node3D" parent="MapLayout/Terrain" unique_id=1182990938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -8, 60)
+
+[node name="Gameplay" type="Node3D" parent="MapLayout" unique_id=1040382812]
+
+[node name="Spawn_Player" type="Node3D" parent="MapLayout/Gameplay" unique_id=1730117690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
+
+[node name="Spawn_Boat" type="Node3D" parent="MapLayout/Gameplay" unique_id=698588500]
+transform = Transform3D(-1, 0, -3.2584137e-07, 0, 1, 0, 3.2584137e-07, 0, -1, 3, 0, 36.2)
+
+[node name="Spawn_BoatDock" type="Node3D" parent="MapLayout/Gameplay" unique_id=711926871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.3, 31.5)
+
+[node name="Boat_Fishing_01" type="Node3D" parent="MapLayout/Gameplay" unique_id=2006527288]
+transform = Transform3D(0.82903755, 0, 0.5591929, 0, 1, 0, -0.5591929, 0, 0.82903755, 9.5, 0, 23.7)
+
+[node name="Boat_Fishing_02" type="Node3D" parent="MapLayout/Gameplay" unique_id=827831395]
+transform = Transform3D(0.52991927, 0, -0.8480481, 0, 1, 0, 0.8480481, 0, 0.52991927, -5.5, 0, 28.4)
+
+[node name="Boat_Harbor_03" type="Node3D" parent="MapLayout/Gameplay" unique_id=206182724]
+transform = Transform3D(0.9396926, 0, 0.34202015, 0, 1, 0, -0.34202015, 0, 0.9396926, 12.8, 0, 35.4)
+
+[node name="Boat_Harbor_04" type="Node3D" parent="MapLayout/Gameplay" unique_id=203798844]
+transform = Transform3D(0.89879405, 0, -0.43837115, 0, 1, 0, 0.43837115, 0, 0.89879405, -8, 0, 38.5)
+
+[node name="HarborDockEast" type="Node3D" parent="MapLayout/Gameplay" unique_id=242407789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.85, 0, 24.4)
+
+[node name="HarborDockWest" type="Node3D" parent="MapLayout/Gameplay" unique_id=1726714505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.75, 0, 32.3)
+
+[node name="HarborFuelPoint" type="Node3D" parent="MapLayout/Gameplay" unique_id=1315814527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.1, 0, 10.8)
+
+[node name="Dive_Buoy" type="Node3D" parent="MapLayout/Gameplay" unique_id=699704972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 95)
+
+[node name="GeneratedItems" type="Node3D" parent="MapLayout" unique_id=94789675]
+
+[node name="Preview_CrewSun" type="Node3D" parent="MapLayout/GeneratedItems" unique_id=946585055]
+transform = Transform3D(-1, 0, -6.2783295e-07, 0, 1, 0, 6.2783295e-07, 0, -1, 3.75, 0.35335934, 36)
+
+[node name="Decor_Lawn_007" type="Node3D" parent="MapLayout/GeneratedItems" unique_id=2058671593]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46, 0, -22)
+
+[node name="Decor_Tree_013" type="Node3D" parent="MapLayout/GeneratedItems" unique_id=548734996]
+transform = Transform3D(-0.9998477, 0, -0.017452458, 0, 1, 0, 0.017452458, 0, -0.9998477, -6.8, 0, -13)

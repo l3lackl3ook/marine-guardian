@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bycgjymvbqeby"
+path.s3tc="res://.godot/imported/fish_clownfish_tripo_image_7bf8c840-8459-47a2-a957-53262153d1c4_0.jpg-11d9c268060fd2c48210a3304f6bb76b.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "675ce61ec71a384891f6a61b25f8aa0e"
+}
+
+[deps]
+
+source_file="res://assets/props/misc/fish_clownfish_tripo_image_7bf8c840-8459-47a2-a957-53262153d1c4_0.jpg"
+dest_files=["res://.godot/imported/fish_clownfish_tripo_image_7bf8c840-8459-47a2-a957-53262153d1c4_0.jpg-11d9c268060fd2c48210a3304f6bb76b.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.75
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=1024
+detect_3d/compress_to=0

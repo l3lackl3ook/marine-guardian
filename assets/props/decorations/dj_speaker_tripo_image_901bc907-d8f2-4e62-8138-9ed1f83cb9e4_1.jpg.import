@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://b6e774o4mi532"
+path.s3tc="res://.godot/imported/dj_speaker_tripo_image_901bc907-d8f2-4e62-8138-9ed1f83cb9e4_1.jpg-c733af268feb7019a96980cc5824d4a5.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "31802fff7b9075e9c709584d61dfab94"
+}
+
+[deps]
+
+source_file="res://assets/props/decorations/dj_speaker_tripo_image_901bc907-d8f2-4e62-8138-9ed1f83cb9e4_1.jpg"
+dest_files=["res://.godot/imported/dj_speaker_tripo_image_901bc907-d8f2-4e62-8138-9ed1f83cb9e4_1.jpg-c733af268feb7019a96980cc5824d4a5.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.75
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=1024
+detect_3d/compress_to=0

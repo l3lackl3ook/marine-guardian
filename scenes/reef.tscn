@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bmarinereef01"]
+
+[ext_resource type="Script" uid="uid://ckkyh8pd4ufko" path="res://scripts/reef_world.gd" id="1_reef"]
+
+[node name="ReefWorld" type="Node3D" unique_id=3396337]
+script = ExtResource("1_reef")

@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://lfylc4ofnwej"
+path.s3tc="res://.godot/imported/club_sofa_tripo_image_80bf0e57-6156-4f82-9fbd-2fc6e1a7ba2f_2.jpg-33ae8e18b3584475a470b4214f392dfc.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "d6d6fdd6e1db2021e9145c8763b70e3a"
+}
+
+[deps]
+
+source_file="res://assets/props/furniture/club_sofa_tripo_image_80bf0e57-6156-4f82-9fbd-2fc6e1a7ba2f_2.jpg"
+dest_files=["res://.godot/imported/club_sofa_tripo_image_80bf0e57-6156-4f82-9fbd-2fc6e1a7ba2f_2.jpg-33ae8e18b3584475a470b4214f392dfc.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.75
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=1
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=1
+roughness/src_normal="res://assets/props/furniture/club_sofa_tripo_image_80bf0e57-6156-4f82-9fbd-2fc6e1a7ba2f_2.jpg"
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=1024
+detect_3d/compress_to=0
